@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 // sandbox stub
-// @ts-expect-error - CSS import types are provided by Next.js
 import "./globals.css";
 import { site } from "@/lib/site";
 
